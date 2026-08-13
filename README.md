@@ -16,7 +16,7 @@
 
 ## About Me
 
-I am **Anish Kumar Thakur**, an AI Research Engineer with a B.Tech in CS from **ABV-IIITM Gwalior (2021-2025)**. I build production AI systems designed to hold up under real-world conditions, not just in demos.
+I am **Anish Kumar Thakur**, an AI Engineer with a B.Tech in CS from **ABV-IIITM Gwalior (2021-2025)**. I build production AI systems designed to hold up under real-world conditions.
 
 Currently open to full-time roles in **AI Engineering · Research Engineering · LLM Systems · MLOps**.
 
