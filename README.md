@@ -28,7 +28,7 @@ Currently open to full-time roles in **AI Engineering · Research Engineering ·
 |-------|-------|--------|
 | **PRISM: Probabilistic Reasoning and Inference for Scalable Multi-agent systems** — Embodied AI | Under Peer Review 2026 | Under Review |
 | **CSD-BMIA: Cross-Spectral Distillation for Biomechanical Motion Intelligence in Autonomous systems** — Robots AI | Under Peer Review 2026 | Under Review |
-| **Breast Cancer Detection Using Machine Learning** | IEEE AISC 2024 | IEEE Published |
+| ** Adaptive Class Imbalance Mitigation for Multi-Class Stock Chart Pattern Recognition Using LSTM Networks ** | ICMLT 2026, Berlin,Germany | IEEE Germany Section |
 
 ---
 
