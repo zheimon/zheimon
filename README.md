@@ -26,8 +26,8 @@ Currently open to full-time roles in **AI Engineering · Research Engineering ·
 
 | Paper | Venue | Status |
 |-------|-------|--------|
-| **PRISM: Probabilistic Reasoning and Inference for Scalable Multi-agent systems** — Embodied AI | Under Peer Review 2026 | Under Review |
-| **CSD-BMIA: Cross-Spectral Distillation for Biomechanical Motion Intelligence in Autonomous systems** — Robots AI | Under Peer Review 2026 | Under Review |
+| **PRISM:Provably Robust Inference via Structured Token Masking for Medical Vision Transformers** — Embodied AI | Under Peer Review 2026 | Under Review |
+| **CSD-BMIA:Collapse Stability Duality: Test-Time Adaptation via Mutual Information Maximization ** — Robots AI | Under Peer Review 2026 | Under Review |
 | ** Adaptive Class Imbalance Mitigation for Multi-Class Stock Chart Pattern Recognition Using LSTM Networks ** | ICMLT 2026, Berlin,Germany | IEEE Germany Section |
 
 ---
@@ -42,21 +42,21 @@ Stack: Python, LangGraph, FastAPI, Redis, Docker, Prometheus
 ---
 
 ### PRISM — Embodied AI Research System
-Probabilistic reasoning framework for scalable multi-agent systems in physical environments. Under peer review 2026.
+Provably Robust Inference via Structured Token Masking for Medical Vision Transformers. Under peer review 2026.
 
 Stack: Python, PyTorch, ROS2, Gazebo, CUDA
 
 ---
 
-### CSD-BMIA — Biomechanical Motion Intelligence
-Cross-spectral distillation for autonomous robots interpreting human motion in degraded conditions. Under peer review 2026.
+### CSD-BMIA — Test Tine Adaption 
+Collapse Stability Duality: Test-Time Adaptation via Mutual Information Maximization. Under peer review 2026.
 
 Stack: Python, PyTorch, OpenCV, ROS2, TensorRT
 
 ---
 
 ### Stock-Predictor — Quantitative Trading Engine
-Ensemble ML model combining LSTM, transformer attention, and technical indicators for intraday equity prediction.
+Adaptive Class Imbalance Mitigation for Multi-Class Stock Chart Pattern Recognition Using LSTM Networks.
 
 Stack: Python, PyTorch, Pandas, FastAPI
 
