@@ -20,15 +20,6 @@ I am **Anish Kumar Thakur**, an AI Engineer with a B.Tech in CS from **ABV-IIITM
 
 Currently open to full-time roles in **AI Engineering · Research Engineering · LLM Systems · MLOps**.
 
----
-
-## Research Papers
-
-| Paper | Venue | Status |
-|-------|-------|--------|
-| **PRISM:Provably Robust Inference via Structured Token Masking for Medical Vision Transformers** — Embodied AI | Under Peer Review 2026 | Under Review |
-| **CSD-BMIA:Collapse Stability Duality: Test-Time Adaptation via Mutual Information Maximization ** — Robuts AI | Under Peer Review 2026 | Under Review |
-| ** Adaptive Class Imbalance Mitigation for Multi-Class Stock Chart Pattern Recognition Using LSTM Networks ** | ICMLT 2026, Berlin,Germany | IEEE Germany Section |
 
 ---
 
